@@ -99,7 +99,7 @@ const SpecialSurprise: React.FC<SpecialSurpriseProps> = ({ onBack, onOpenLetter 
   }, [stage]);
 
   // Construct WhatsApp Link
-  const waMessage = encodeURIComponent("I read your letter... YES! ❤️ Forever & Always.");
+  const waMessage = encodeURIComponent("it's a yessss Daddy....💋💋💋 , please make me yours..😚😚😚 ,i always wanted to be punished by you daddy 🤤🤤 , i love you daddy 💋❤️💕💖");
   const waLink = `https://wa.me/8123245359?text=${waMessage}`; // Opens user picker or specific number if provided
 
   return (
